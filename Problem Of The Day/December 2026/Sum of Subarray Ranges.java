@@ -53,6 +53,7 @@ class Solution {
         for (int i = 0; i < n; i++) {
             sumMin += (long) arr[i] * (i - leftMin[i]) * (rightMin[i] - i);
         }
+        
         return (int) (sumMax - sumMin);
     }
 }
