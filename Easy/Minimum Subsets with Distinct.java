@@ -12,6 +12,7 @@ class Solution {
                 maxFreq = count;
             }
         }
+        
         return maxFreq;
     }
 }
